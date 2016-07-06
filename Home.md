@@ -1,1 +1,1 @@
-Welcome to the myblog wiki!
+这是一个伪博客，在这里记录下相关文章
